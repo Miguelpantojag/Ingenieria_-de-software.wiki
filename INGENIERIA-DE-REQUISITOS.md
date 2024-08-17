@@ -1,0 +1,1 @@
+**### INGENIERIA DE REQUISITOS 2024B**![](https://nuvaweb.com/wp-content/uploads/ingenieria-de-requisitos.webp)
